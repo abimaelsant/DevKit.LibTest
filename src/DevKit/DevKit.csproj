@@ -11,8 +11,14 @@
 		<PackageProjectUrl>https://github.com/Abimael/DevKit</PackageProjectUrl>
 		<GeneratePackageOnBuild>false</GeneratePackageOnBuild>
 		<PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<PackageIcon>icon.png</PackageIcon>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
 	</PropertyGroup>
 
+	<ItemGroup>
+	<None Include="README.md" Pack="true" PackagePath="\" />
+	<None Include="icon.png" Pack="true" PackagePath="\" />
+	</ItemGroup>
 </Project>
