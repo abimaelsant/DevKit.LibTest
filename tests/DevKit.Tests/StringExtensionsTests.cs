@@ -18,5 +18,19 @@ namespace DevKit.Tests
             var result = value.IsNullOrEmpty();
             Assert.True(result);
         }
+
+        [Fact]
+        public void ContainsOnlyLetters_ShouldReturnTrueWhenValueContainsOnlyLetters()
+        {
+            var result = "Test".ContainsOnlyLetters();
+            Assert.True(result);
+        }
+        
+        [Fact]
+        public void ContainsOnlyLetters_ShouldReturnFalseWhenValueContainsNonLetters()
+        {
+            var result = "Test123".ContainsOnlyLetters();
+            Assert.False(result);
+        }
     }
 }

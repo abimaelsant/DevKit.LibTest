@@ -1,15 +1,12 @@
-name: DevKit CI
+name: DevKit Publish
 
 on:
   push:
-    branches:
-      - dev
-  pull_request:
-    branches:
-      - dev
-
+    tags:
+      - 'v*'
+  
 jobs:
-  build:
+  publish:
     runs-on: ubuntu-latest
 
     steps:
@@ -28,4 +25,14 @@ jobs:
       
       - name: Test
         run: dotnet test --configuration Release --no-build
-    
+
+      - name: Extract Version
+        id: version
+        shell: bash
+        run: echo "value=${GITHUB_REF_NAME#v}" >> $GITHUB_OUTPUT
+
+      - name: Pack
+        run: dotnet pack src/DevKit/DevKit.csproj --configuration Release --no-build --output ./artifacts -p:PackageVersion=${{ steps.version.outputs.value }}
+      
+      - name: Publish to NuGet
+        run: dotnet nuget push ./artifacts/*.nupkg --source https://api.nuget.org/v3/index.json --api-key ${{ secrets.NUGET_API_KEY }}

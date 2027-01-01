@@ -16,5 +16,10 @@
                 return value;
             return char.ToUpper(value[0]) + value[1..];
         }
+
+        public static bool ContainsOnlyLetters(this string value)
+        {
+            return value.All(char.IsLetter);
+        }
     }
 }
