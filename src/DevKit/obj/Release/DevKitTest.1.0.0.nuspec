@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>DevKitTest</id>
+    <version>1.0.0</version>
+    <authors>Abimael</authors>
+    <projectUrl>https://github.com/Abimael/DevKit</projectUrl>
+    <description>DevKit library for .NET</description>
+    <tags>DevKit Library NET</tags>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net11.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\Abimael\OneDrive\Documentos\Estudo\microsserviços-curso\DevKit\src\DevKit\bin\Release\net11.0\DevKit.dll" target="lib\net11.0\DevKit.dll" />
+  </files>
+</package>

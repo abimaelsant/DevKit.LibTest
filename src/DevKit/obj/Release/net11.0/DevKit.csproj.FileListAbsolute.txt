@@ -1,0 +1,12 @@
+C:\Users\Abimael\OneDrive\Documentos\Estudo\microsserviços-curso\DevKit\src\DevKit\bin\Release\net11.0\DevKit.deps.json
+C:\Users\Abimael\OneDrive\Documentos\Estudo\microsserviços-curso\DevKit\src\DevKit\bin\Release\net11.0\DevKit.dll
+C:\Users\Abimael\OneDrive\Documentos\Estudo\microsserviços-curso\DevKit\src\DevKit\bin\Release\net11.0\DevKit.pdb
+C:\Users\Abimael\OneDrive\Documentos\Estudo\microsserviços-curso\DevKit\src\DevKit\obj\Release\net11.0\DevKit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abimael\OneDrive\Documentos\Estudo\microsserviços-curso\DevKit\src\DevKit\obj\Release\net11.0\DevKit.AssemblyInfoInputs.cache
+C:\Users\Abimael\OneDrive\Documentos\Estudo\microsserviços-curso\DevKit\src\DevKit\obj\Release\net11.0\DevKit.AssemblyInfo.cs
+C:\Users\Abimael\OneDrive\Documentos\Estudo\microsserviços-curso\DevKit\src\DevKit\obj\Release\net11.0\DevKit.csproj.CoreCompileInputs.cache
+C:\Users\Abimael\OneDrive\Documentos\Estudo\microsserviços-curso\DevKit\src\DevKit\obj\Release\net11.0\DevKit.dll
+C:\Users\Abimael\OneDrive\Documentos\Estudo\microsserviços-curso\DevKit\src\DevKit\obj\Release\net11.0\refint\DevKit.dll
+C:\Users\Abimael\OneDrive\Documentos\Estudo\microsserviços-curso\DevKit\src\DevKit\obj\Release\net11.0\DevKit.pdb
+C:\Users\Abimael\OneDrive\Documentos\Estudo\microsserviços-curso\DevKit\src\DevKit\obj\Release\net11.0\ref\DevKit.dll
+C:\Users\Abimael\OneDrive\Documentos\Estudo\microsserviços-curso\DevKit\src\DevKit\obj\Release\net11.0\DevKit.csproj.Up2Date

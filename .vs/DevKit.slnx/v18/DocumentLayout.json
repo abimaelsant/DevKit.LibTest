@@ -1,0 +1,127 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Abimael\\OneDrive\\Documentos\\Estudo\\microsservi\u00E7os-curso\\DevKit\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23423D9A-2C11-EC96-B524-B83986CD04F5}|src\\DevKit\\DevKit.csproj|c:\\users\\abimael\\onedrive\\documentos\\estudo\\microsservi\u00E7os-curso\\devkit\\src\\devkit\\devkit.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{23423D9A-2C11-EC96-B524-B83986CD04F5}|src\\DevKit\\DevKit.csproj|solutionrelative:src\\devkit\\devkit.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423D9A-2C11-EC96-B524-B83986CD04F5}|src\\DevKit\\DevKit.csproj|c:\\users\\abimael\\onedrive\\documentos\\estudo\\microsservi\u00E7os-curso\\devkit\\src\\devkit\\extensions\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423D9A-2C11-EC96-B524-B83986CD04F5}|src\\DevKit\\DevKit.csproj|solutionrelative:src\\devkit\\extensions\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2964E83A-03E4-C28E-E986-CE5F0A4B3CEC}|tests\\DevKit.Tests\\DevKit.Tests.csproj|c:\\users\\abimael\\onedrive\\documentos\\estudo\\microsservi\u00E7os-curso\\devkit\\tests\\devkit.tests\\cpfvalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2964E83A-03E4-C28E-E986-CE5F0A4B3CEC}|tests\\DevKit.Tests\\DevKit.Tests.csproj|solutionrelative:tests\\devkit.tests\\cpfvalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2964E83A-03E4-C28E-E986-CE5F0A4B3CEC}|tests\\DevKit.Tests\\DevKit.Tests.csproj|c:\\users\\abimael\\onedrive\\documentos\\estudo\\microsservi\u00E7os-curso\\devkit\\tests\\devkit.tests\\stringextensionstests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2964E83A-03E4-C28E-E986-CE5F0A4B3CEC}|tests\\DevKit.Tests\\DevKit.Tests.csproj|solutionrelative:tests\\devkit.tests\\stringextensionstests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423D9A-2C11-EC96-B524-B83986CD04F5}|src\\DevKit\\DevKit.csproj|c:\\users\\abimael\\onedrive\\documentos\\estudo\\microsservi\u00E7os-curso\\devkit\\src\\devkit\\validators\\cpfvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423D9A-2C11-EC96-B524-B83986CD04F5}|src\\DevKit\\DevKit.csproj|solutionrelative:src\\devkit\\validators\\cpfvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423D9A-2C11-EC96-B524-B83986CD04F5}|src\\DevKit\\DevKit.csproj|c:\\users\\abimael\\onedrive\\documentos\\estudo\\microsservi\u00E7os-curso\\devkit\\src\\devkit\\extensions\\datetimeextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423D9A-2C11-EC96-B524-B83986CD04F5}|src\\DevKit\\DevKit.csproj|solutionrelative:src\\devkit\\extensions\\datetimeextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DevKit",
+              "DocumentMoniker": "C:\\Users\\Abimael\\OneDrive\\Documentos\\Estudo\\microsservi\u00E7os-curso\\DevKit\\src\\DevKit\\DevKit.csproj",
+              "RelativeDocumentMoniker": "src\\DevKit\\DevKit.csproj",
+              "ToolTip": "C:\\Users\\Abimael\\OneDrive\\Documentos\\Estudo\\microsservi\u00E7os-curso\\DevKit\\src\\DevKit\\DevKit.csproj",
+              "RelativeToolTip": "src\\DevKit\\DevKit.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-31T21:08:16.908Z",
+              "EditorCaption": "",
+              "OwnerCaption": "DevKit"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CpfValidatorTests.cs",
+              "DocumentMoniker": "C:\\Users\\Abimael\\OneDrive\\Documentos\\Estudo\\microsservi\u00E7os-curso\\DevKit\\tests\\DevKit.Tests\\CpfValidatorTests.cs",
+              "RelativeDocumentMoniker": "tests\\DevKit.Tests\\CpfValidatorTests.cs",
+              "ToolTip": "C:\\Users\\Abimael\\OneDrive\\Documentos\\Estudo\\microsservi\u00E7os-curso\\DevKit\\tests\\DevKit.Tests\\CpfValidatorTests.cs",
+              "RelativeToolTip": "tests\\DevKit.Tests\\CpfValidatorTests.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T21:04:54.463Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StringExtensionsTests.cs",
+              "DocumentMoniker": "C:\\Users\\Abimael\\OneDrive\\Documentos\\Estudo\\microsservi\u00E7os-curso\\DevKit\\tests\\DevKit.Tests\\StringExtensionsTests.cs",
+              "RelativeDocumentMoniker": "tests\\DevKit.Tests\\StringExtensionsTests.cs",
+              "ToolTip": "C:\\Users\\Abimael\\OneDrive\\Documentos\\Estudo\\microsservi\u00E7os-curso\\DevKit\\tests\\DevKit.Tests\\StringExtensionsTests.cs",
+              "RelativeToolTip": "tests\\DevKit.Tests\\StringExtensionsTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T21:01:09.209Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CpfValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Abimael\\OneDrive\\Documentos\\Estudo\\microsservi\u00E7os-curso\\DevKit\\src\\DevKit\\Validators\\CpfValidator.cs",
+              "RelativeDocumentMoniker": "src\\DevKit\\Validators\\CpfValidator.cs",
+              "ToolTip": "C:\\Users\\Abimael\\OneDrive\\Documentos\\Estudo\\microsservi\u00E7os-curso\\DevKit\\src\\DevKit\\Validators\\CpfValidator.cs",
+              "RelativeToolTip": "src\\DevKit\\Validators\\CpfValidator.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABUAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T20:54:43.055Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DateTimeExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Abimael\\OneDrive\\Documentos\\Estudo\\microsservi\u00E7os-curso\\DevKit\\src\\DevKit\\Extensions\\DateTimeExtensions.cs",
+              "RelativeDocumentMoniker": "src\\DevKit\\Extensions\\DateTimeExtensions.cs",
+              "ToolTip": "C:\\Users\\Abimael\\OneDrive\\Documentos\\Estudo\\microsservi\u00E7os-curso\\DevKit\\src\\DevKit\\Extensions\\DateTimeExtensions.cs",
+              "RelativeToolTip": "src\\DevKit\\Extensions\\DateTimeExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T20:51:45.519Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StringExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Abimael\\OneDrive\\Documentos\\Estudo\\microsservi\u00E7os-curso\\DevKit\\src\\DevKit\\Extensions\\StringExtensions.cs",
+              "RelativeDocumentMoniker": "src\\DevKit\\Extensions\\StringExtensions.cs",
+              "ToolTip": "C:\\Users\\Abimael\\OneDrive\\Documentos\\Estudo\\microsservi\u00E7os-curso\\DevKit\\src\\DevKit\\Extensions\\StringExtensions.cs",
+              "RelativeToolTip": "src\\DevKit\\Extensions\\StringExtensions.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T20:48:02.631Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
